@@ -71,3 +71,13 @@ Keep your completed profile, lead data and keys out of public repositories.
 - Scores, timings and targets are starting points. Tune them on your own results.
 - The compliance notes are a checklist, not legal advice.
 - StoryBrand and the SB7 Framework belong to StoryBrand and Donald Miller. This project is not affiliated with or endorsed by them, or by any CRM or data vendor.
+
+## Use it, and give credit
+
+You're free to use, change and share these skills under the [MIT License](LICENSE). Keep the license notice with any copy.
+
+If you share or build on them, please credit:
+
+> Based on [AI Outreach Agents](https://github.com/RumshaFatima/ai-outreach-agents) by Rumsha Fatima, Director Marketing at RepStack
+
+The demo video and the RepStack name are not covered by the license.
