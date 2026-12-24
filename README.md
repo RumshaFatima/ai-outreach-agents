@@ -36,6 +36,12 @@ flowchart LR
 
 ## The GoHighLevel workflows
 
+**Watch the CRM setup (6 minutes)**
+
+https://github.com/user-attachments/assets/492df408-40f9-4992-8d9a-90a946476e38
+
+The pipeline, the contact record, the call scripts, call outcomes and Slack alerts. Contact details are covered.
+
 14 workflows run the follow-up. [See every diagram](docs/GHL-WORKFLOWS.md). Two of the most useful:
 
 **Reply handler**
