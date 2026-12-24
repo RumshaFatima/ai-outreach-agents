@@ -8,9 +8,9 @@ Created by **Rumsha Fatima**, Director Marketing at RepStack. This is an educati
 
 ## Watch the demo
 
-[![Outreach Agent dashboard showing the full relay](demo/outreach-agent-demo.jpg)](demo/outreach-agent-demo.mp4)
+https://github.com/user-attachments/assets/19c32fc8-88cf-45e1-be3e-800a4f3bce59
 
-[Watch the 2-minute walkthrough](demo/outreach-agent-demo.mp4). It uses sample data and shows the original system. The dashboard and CRM workflows in the video are not part of this repo.
+A 2-minute walkthrough. It uses sample data and shows the original system. The dashboard is not part of this repo. The CRM workflows are [drawn out here](docs/GHL-WORKFLOWS.md).
 
 ## The relay
 
@@ -33,6 +33,18 @@ flowchart LR
 | [outreach-analyst](skills/outreach-analyst/SKILL.md) | Builds the funnel report and names what to fix | Change the CRM |
 
 **[See what every skill includes, the connectors behind it, and which tools are free or paid](docs/SKILLS-AND-TOOLS.md)**
+
+## The GoHighLevel workflows
+
+14 workflows run the follow-up. [See every diagram](docs/GHL-WORKFLOWS.md). Two of the most useful:
+
+**Reply handler**
+
+![Reply handler workflow](workflows/w03-reply.png)
+
+**Call outcome router**
+
+![Call outcome router workflow](workflows/w04-call-outcome.png)
 
 ## Ideas worth borrowing
 
